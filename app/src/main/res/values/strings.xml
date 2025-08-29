@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Agendamiento Citas</string>
+    <string name="titulo_bienvenida">Bienvenido a Citas Médicas</string>
+    <string name="agendar_cita">Agendar Cita</string>
+    <string name="ver_citas">Ver Citas</string>
+    <string name="guardar">Guardar</string>
+    <string name="titulo_lista">Mis Citas</string>
+    <string name="paciente">Paciente</string>
+    <string name="fecha">Fecha (AAAA-MM-DD)</string>
+    <string name="hora">Hora (HH:MM)</string>
+    <string name="descripcion">Descripción</string>
+</resources>
